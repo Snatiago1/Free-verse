@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<title>Settings - Freeverse</title><link rel="stylesheet" href="style.css">
+<script src="common.js"></script></head><body>
+<header class="top"><a class="ic" href="index.html" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a>
+<button class="ic" id="th" type="button" aria-label="Switch theme"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></svg></button></header>
+<main><h1>Settings</h1><p class="sub">Your key stays in this browser and is sent only to Google through our server.</p>
+<form id="f" autocomplete="off"><div class="row"><input type="password" id="k" placeholder="Gemini API key" maxlength="60" spellcheck="false" autocomplete="off" aria-label="Gemini API key">
+<button class="ic" id="eye" type="button" aria-label="Show key"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+<button class="btn" type="submit">Connect</button></div></form><p id="msg" role="status"></p></main>
+<script src="settings.js" defer></script></body></html>
